@@ -1,0 +1,29 @@
+{
+  "contacts": [
+    {
+      "name": "Олена",
+      "phones": [
+        "0987654321"
+      ],
+      "email": "olena@gmail.com",
+      "birthday": "22.12.1985"
+    },
+    {
+      "name": "Володимир",
+      "phones": [
+        "0472184769"
+      ],
+      "email": "test2@mail.com",
+      "birthday": "01.01.1900"
+    },
+    {
+      "name": "Павло",
+      "phones": [
+        "2345654329",
+        "0375837165"
+      ],
+      "email": null,
+      "birthday": "05.10.2000"
+    }
+  ]
+}
